@@ -47,5 +47,6 @@ feature 分支用来开发具体的功能，一般 fork 自 develop 分支，最
 我们来看几个相关的命令。
 
 **从 develop 分支建一个 feature 分支，并切换到 feature 分支**
+
 `$ git checkout -b myfeature develop
 Switched to a new branch "myfeature"`
